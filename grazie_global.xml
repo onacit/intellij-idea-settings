@@ -58,5 +58,6 @@
         </option>
       </SuppressingContext>
     </option>
+    <option name="specificationAnalysisEnabled" value="true" />
   </component>
 </application>
